@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Images`
 
 Fournit le format d’image GsI et les fonctions d’image utilisées par GSEVS.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation

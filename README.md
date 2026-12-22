@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Images`
 
 Provides the GsI image format and image facilities used by GSEVS.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
